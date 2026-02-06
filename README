@@ -1,0 +1,10 @@
+WEEK THREE TASK
+
+Simple chatbot using LangChain & OpenAI API — create a notebook or script that accepts user questions and returns answers using LangChain chains; test with 5 sample queries and include setup notes (API key usage, env vars).
+
+ 
+## HOW TO RUN
+source .venv/bin/activate 
+## This project uses the OpenAI API.
+## You will need your own OpenAI API key to run it.
+   
